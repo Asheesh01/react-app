@@ -1,0 +1,183 @@
+{
+  "easy": [
+    {
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlinks Text Mark Language",
+        "Hyper Transfer Markup Language"
+      ],
+      "correctAnswer": "Hyper Text Markup Language"
+    },
+    {
+      "question": "Which tag is used to display the largest heading in HTML?",
+      "options": ["<h6>", "<heading>", "<h1>", "<head>"],
+      "correctAnswer": "<h1>"
+    },
+    {
+      "question": "Which property is used in CSS to change text color?",
+      "options": ["font-color", "color", "text-color", "background-color"],
+      "correctAnswer": "color"
+    },
+    {
+      "question": "Inside which HTML element do we put JavaScript?",
+      "options": ["<js>", "<javascript>", "<script>", "<code>"],
+      "correctAnswer": "<script>"
+    },
+    {
+      "question": "Which symbol is used for single-line comments in JavaScript?",
+      "options": ["//", "#", "/* */", "<!-- -->"],
+      "correctAnswer": "//"
+    },
+    {
+      "question": "Which HTML attribute specifies an image source?",
+      "options": ["src", "href", "alt", "link"],
+      "correctAnswer": "src"
+    },
+    {
+      "question": "Which tag is used to create a hyperlink in HTML?",
+      "options": ["<link>", "<a>", "<href>", "<nav>"],
+      "correctAnswer": "<a>"
+    },
+    {
+      "question": "CSS stands for?",
+      "options": [
+        "Creative Style System",
+        "Cascading Style Sheets",
+        "Computer Style Sheet",
+        "Colorful Style Sheets"
+      ],
+      "correctAnswer": "Cascading Style Sheets"
+    },
+    {
+      "question": "Which property is used to set background color in CSS?",
+      "options": ["bgcolor", "background-color", "color", "background"],
+      "correctAnswer": "background-color"
+    },
+    {
+      "question": "Which HTML tag is used for line break?",
+      "options": ["<break>", "<br>", "<lb>", "<newline>"],
+      "correctAnswer": "<br>"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Which method is used to select an element by ID in JavaScript?",
+      "options": [
+        "getElementByClassName",
+        "getElementById",
+        "querySelectorAll",
+        "getElementsByTagName"
+      ],
+      "correctAnswer": "getElementById"
+    },
+    {
+      "question": "Which operator is used to compare both value and type in JavaScript?",
+      "options": ["=", "==", "===", "!="],
+      "correctAnswer": "==="
+    },
+    {
+      "question": "Which CSS property controls the size of text?",
+      "options": ["font-size", "text-style", "text-size", "font-weight"],
+      "correctAnswer": "font-size"
+    },
+    {
+      "question": "Which HTML element is used for creating an unordered list?",
+      "options": ["<ol>", "<list>", "<ul>", "<li>"],
+      "correctAnswer": "<ul>"
+    },
+    {
+      "question": "How do you write 'Hello World' in an alert box?",
+      "options": [
+        "alertBox('Hello World');",
+        "msg('Hello World');",
+        "alert('Hello World');",
+        "msgBox('Hello World');"
+      ],
+      "correctAnswer": "alert('Hello World');"
+    },
+    {
+      "question": "Which CSS property makes text bold?",
+      "options": ["font-style", "font-weight", "text-bold", "text-style"],
+      "correctAnswer": "font-weight"
+    },
+    {
+      "question": "Which tag is used to define a table row in HTML?",
+      "options": ["<td>", "<tr>", "<table>", "<th>"],
+      "correctAnswer": "<tr>"
+    },
+    {
+      "question": "Which built-in method combines the text of two strings in JavaScript?",
+      "options": ["concat()", "append()", "attach()", "combine()"],
+      "correctAnswer": "concat()"
+    },
+    {
+      "question": "Which CSS property sets the space inside the border of an element?",
+      "options": ["margin", "padding", "border", "spacing"],
+      "correctAnswer": "padding"
+    },
+    {
+      "question": "Which HTML attribute specifies alternative text for an image?",
+      "options": ["src", "alt", "title", "longdesc"],
+      "correctAnswer": "alt"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Which feature does WeakMap have?",
+      "options": [
+        "Keys must be objects",
+        "Keys can be primitives",
+        "Iteration is supported",
+        "Values are garbage collected only manually"
+      ],
+      "correctAnswer": "Keys must be objects"
+    },
+    {
+      "question": "Which JavaScript method is used to filter elements in an array?",
+      "options": ["map()", "forEach()", "filter()", "reduce()"],
+      "correctAnswer": "filter()"
+    },
+    {
+      "question": "Which HTML5 API is used for storing data locally without expiration?",
+      "options": ["cookies", "sessionStorage", "localStorage", "cache"],
+      "correctAnswer": "localStorage"
+    },
+    {
+      "question": "Which CSS property allows creating a grid layout?",
+      "options": ["flex", "grid-template", "grid", "display: grid"],
+      "correctAnswer": "display: grid"
+    },
+    {
+      "question": "What is the output of typeof null in JavaScript?",
+      "options": ["null", "undefined", "object", "number"],
+      "correctAnswer": "object"
+    },
+    {
+      "question": "Which event is triggered when a user presses a key?",
+      "options": ["onchange", "onpress", "onkeydown", "onhover"],
+      "correctAnswer": "onkeydown"
+    },
+    {
+      "question": "Which JavaScript object is used for handling promises?",
+      "options": ["Promise", "Async", "Await", "Generator"],
+      "correctAnswer": "Promise"
+    },
+    {
+      "question": "Which CSS function is used to apply transformations?",
+      "options": ["rotate()", "translate()", "scale()", "transform()"],
+      "correctAnswer": "transform()"
+    },
+    {
+      "question": "Which method is used to fetch data from an API in JavaScript?",
+      "options": ["fetch()", "get()", "ajax()", "httpRequest()"],
+      "correctAnswer": "fetch()"
+    },
+    {
+      "question": "Which HTML tag is used for semantic navigation?",
+      "options": ["<nav>", "<navigate>", "<menu>", "<section>"],
+      "correctAnswer": "<nav>"
+    }
+  ]
+}
